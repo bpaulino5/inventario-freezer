@@ -1,4 +1,4 @@
-# ❄️ Inventário do Freezer
+# Inventário do Freezer
 
 ![Testes](https://github.com/bpaulino5/inventario-freezer/actions/workflows/testes.yml/badge.svg)
 
@@ -56,12 +56,4 @@ São recomendações de qualidade para -18 °C contínuos. A base é a tabela do
 [FoodSafety.gov](https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts);
 itens marcados como "Estimativa" no catálogo não vieram dela.
 
-## O que aprendi
-- Separar as regras da interface facilita testar e trocar o front-end.
-- Comparar "faltam até N dias" evita perder avisos quando o computador fica desligado.
-- Guardar os avisos enviados no banco evita notificações repetidas.
 
-## Próximos passos
-- [ ] Confirmar ações no terminal e permitir desfazer
-- [ ] Bot de notificações
-- [ ] Interface web
