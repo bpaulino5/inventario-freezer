@@ -1,0 +1,21 @@
+[
+["Carne moída","carnes",90,["patinho moido","hamburguer"],"FoodSafety.gov: 3-4 meses"],
+["Bife","carnes",120,["carne bovina","lombo"],"FoodSafety.gov: 4-12 meses"],
+["Frango em pedaços","carnes",270,["frango","peito de frango","coxa de frango"],"Cru. FoodSafety.gov: 9 meses"],
+["Frango inteiro","carnes",365,[],"FoodSafety.gov: 1 ano"],
+["Linguiça","carnes",30,["salsicha"],"FoodSafety.gov: 1-2 meses"],
+["Bacon","carnes",30,[],"FoodSafety.gov: 1 mês"],
+["Carne cozida","prontos",60,["frango cozido","frango grelhado","frango desfiado","carne de panela"],"FoodSafety.gov: 2-6 meses"],
+["Peixe gordo","peixes",60,["salmao","atum"],"FoodSafety.gov: 2-3 meses"],
+["Peixe magro","peixes",120,["tilapia","pescada","bacalhau fresco"],"FoodSafety.gov: 4-8 meses"],
+["Camarão","peixes",180,["lula"],"FoodSafety.gov: 6-18 meses"],
+["Sopa","prontos",60,["caldo","ensopado"],"FoodSafety.gov: 2-3 meses"],
+["Pizza","massas",30,[],"FoodSafety.gov: 1-2 meses"],
+["Lasanha","massas",60,["panqueca"],"Estimativa"],
+["Pão","padaria",90,["pao frances","pao de forma"],"Estimativa"],
+["Pão de queijo","padaria",90,[],"Estimativa: confira a embalagem"],
+["Feijão cozido","graos",90,["feijao"],"Estimativa"],
+["Arroz cozido","graos",90,["arroz"],"Estimativa"],
+["Molho de tomate","molhos",90,["molho vermelho"],"Estimativa"],
+["Legumes branqueados","vegetais",240,["brocolis","cenoura","vagem"],"Estimativa"]
+]
